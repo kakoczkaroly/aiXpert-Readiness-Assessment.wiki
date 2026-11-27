@@ -11,3 +11,11 @@ A team should be able to leave with answers to three practical questions:
 **Example:** A growing company has started using AI in two teams. Its readiness review can help it start a conversation about who owns those uses and what the company should document. This is an illustrative use case, not a client result or a legal conclusion.
 
 [Visit aiXpert](https://aixpert.hu/) · [Wiki home](https://github.com/kakoczkaroly/aiXpert-Readiness-Assessment/wiki)
+
+## A fictional report excerpt
+
+![Illustrative aiXpert report: personalised interpretation, radar chart, and coverage separated from maturity](https://github.com/kakoczkaroly/aiXpert-Readiness-Assessment/blob/main/assets/aiXpert-report-sample.png?raw=true)
+
+The excerpt shows fictional results. It shows how a reader can distinguish a reported inventory gap from an area where assessable information is incomplete. It contains no customer records or questionnaire responses.
+
+The assessment is informed by the [EU AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689) and [ISO/IEC 42001:2023](https://www.iso.org/standard/42001): regulation and management-system standard, respectively. See the [official references and communities](https://github.com/kakoczkaroly/aiXpert-Readiness-Assessment/blob/main/docs/standards-and-community.md), or [join the discussion](https://github.com/kakoczkaroly/aiXpert-Readiness-Assessment/discussions/1).
